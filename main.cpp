@@ -13,14 +13,6 @@ void min_of_two() {
     (void)m;
 }
 
-void sum_odds() {
-    int acc = 0;
-    for (int i = 1; i <= 10; ++i) {
-        if (i % 2 != 0) acc += i;
-    }
-    (void)acc;
-}
-
 void is_prime() {
     int n = 97;
     bool prime = (n > 1);
@@ -31,17 +23,16 @@ void is_prime() {
 }
 
 extern "C" int prime_ripple();
-extern "C" void serene_compass();
-extern "C" void bright_bridge();
-extern "C" void sable_thicket();
+extern "C" void still_crescent();
+extern "C" void verdant_thicket();
+extern "C" void prime_thicket();
 
 int main() {
     mod_cycle();
     min_of_two();
-    sum_odds();
     is_prime();
-    serene_compass();
-    bright_bridge();
-    sable_thicket();
+    still_crescent();
+    verdant_thicket();
+    prime_thicket();
     return prime_ripple();
 }
